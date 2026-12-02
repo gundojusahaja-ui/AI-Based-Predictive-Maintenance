@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pkl
+*.db
+venv/
+.env
+.vscode/
+*.egg-info/
+dist/
+build/
+.DS_Store
+data_extracted/
+static/images/confusion_matrix.png
